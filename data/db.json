@@ -33,7 +33,7 @@
     {
       "id": 4,
       "name": "무우라스",
-      "base_pokemons": ["파오리", "망나뇽"],
+      "base_pokemons": ["무우마", "라프라스"],
       "types": ["고스트", "얼음"],
       "height": 1.8,
       "weight": 150.0,
