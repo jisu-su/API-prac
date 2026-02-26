@@ -8,7 +8,7 @@
       "height": 0.9,
       "weight": 25.0,
       "abilities": ["정전기", "철주먹"],
-      "image_url": "https://raw.githubusercontent.com/user/API-PRAC/main/images/파수몬.png"
+      "image_url": "https://raw.githubusercontent.com/user/API-prac/main/images/파수몬.png"
     },
     {
       "id": 2,
@@ -18,7 +18,7 @@
       "height": 1.0,
       "weight": 31.5,
       "abilities": ["정전기", "점착"],
-      "image_url": "https://raw.githubusercontent.com/user/API-PRAC/main/images/엘퍽이.png"
+      "image_url": "https://raw.githubusercontent.com/user/API-prac/main/images/엘퍽이.png"
     },
     {
       "id": 3,
@@ -28,7 +28,7 @@
       "height": 1.5,
       "weight": 110.0,
       "abilities": ["정신력", "날카로운눈"],
-      "image_url": "https://raw.githubusercontent.com/user/API-PRAC/main/images/파나뇽.png"
+      "image_url": "https://raw.githubusercontent.com/user/API-prac/main/images/파나뇽.png"
     },
     {
       "id": 4,
@@ -38,7 +38,7 @@
       "height": 1.8,
       "weight": 150.0,
       "abilities": ["부유", "조가비갑옷"],
-      "image_url": "https://raw.githubusercontent.com/user/API-PRAC/main/images/무우라스.png"
+      "image_url": "https://raw.githubusercontent.com/user/API-prac/main/images/무우라스.png"
     },
     {
       "id": 5,
@@ -48,7 +48,7 @@
       "height": 5.2,
       "weight": 350.0,
       "abilities": ["옹골찬", "맹화"],
-      "image_url": "https://raw.githubusercontent.com/user/API-PRAC/main/images/톤자몽.png"
+      "image_url": "https://raw.githubusercontent.com/user/API-prac/main/images/톤자몽.png"
     }
   ]
 }
